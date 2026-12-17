@@ -1,7 +1,7 @@
 <h1 align="left">Hello there! I'm Mark.</h1>
 <h3 align="left">A UI/UX designer from Hungary.</h3>
 
-- 🌐 Check out my [Website](https://markkovacsdesign.figma.site)
+- 🌐 Check out my [Website](https://kovacsmarkakos.github.io)
 
 - 💻 All of my projects are available here: [Repositories](https://github.com/kovacsmarkakos?tab=repositories)
 
